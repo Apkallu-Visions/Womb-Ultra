@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600&display=swap');
+
+body, h1, h2, h3, h4, h5, h6, p, label, button, div, span, td, th {
+  font-family: 'Cormorant', serif;
+}
+
+/* Keep ONLY the input boxes with the original clean sans-serif font */
+input, 
+input[type="number"], 
+input[type="text"] {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif !important;
+}
